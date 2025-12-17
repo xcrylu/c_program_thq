@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="chapter7-13/chapter7-13.vcxproj" Id="7be33b49-2a83-4916-bc5d-6edf75630db5" />
+  <Project Path="chapter7/chapter7.vcxproj" Id="97950b5b-840d-4de1-a140-56474dfaa282" />
+  <Project Path="chapter8/chapter8.vcxproj" Id="68498614-8d28-4618-8cdd-42bf06058350" />
+  <Project Path="chapter9/chapter9.vcxproj" Id="f2ce07e9-0cb6-4599-8435-385532666a5a" />
+  <Project Path="game/game.vcxproj" Id="eb63dc22-5cc0-4b4a-8434-aad81ececf56" />
+  <Project Path="pongGame/pongGame.vcxproj" Id="fd8a02ac-1390-42ec-87c4-77a4a9ebe0be" />
+  <Project Path="ScoreManage/ScoreManage.vcxproj" Id="d47161ca-fd60-4835-b862-906cab24bf91" />
+  <Project Path="structTest/structTest.vcxproj" Id="7bcc6b21-03e6-412a-9681-e752ddd52752" />
+</Solution>
